@@ -1,0 +1,19 @@
+Dataset rows: 4521
+Train/test rows: 3616 / 905
+
+KNN CLASSIFIER RESULTS
+Confusion Matrix:
+ [[756  45]
+ [ 97   7]]
+Precision: 0.135
+Recall: 0.067
+F1-score: 0.09
+ROC-AUC: 0.532
+
+False Positive:
+The model predicts that a customer subscribed (yes),
+but the customer actually did not subscribe (no).
+
+False Negative:
+The model predicts that a customer did not subscribe (no),
+but the customer actually subscribed (yes).
