@@ -1,0 +1,31 @@
+Dataset rows: 4521
+Training rows: 2712
+Validation rows: 904
+Testing rows: 905
+
+VALIDATION RESULTS
+KNN | Setting: 3 | Validation F1: 0.149
+KNN | Setting: 5 | Validation F1: 0.092
+KNN | Setting: 9 | Validation F1: 0.052
+Decision Tree | Setting: 3 | Validation F1: 0.034
+Decision Tree | Setting: 5 | Validation F1: 0.067
+Decision Tree | Setting: 8 | Validation F1: 0.115
+
+BEST MODEL SELECTED
+Classifier: KNN
+Setting: 3
+Validation F1: 0.149
+
+FINAL TEST RESULTS
+Confusion Matrix:
+ [[779  22]
+ [ 91  13]]
+Precision: 0.371
+Recall: 0.125
+F1-score: 0.187
+ROC-AUC: 0.583
+
+CONCLUSION
+The selected model produced 91 false negatives on the test dataset.
+The recall is relatively low, meaning the model misses many customers who actually subscribed.
+Reducing false negatives and improving recall is important for identifying more potential bank customers.
